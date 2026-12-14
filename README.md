@@ -26,9 +26,9 @@ Linux/macOS copy command: `cp .env.example .env`
 Example registration JSON:
 ```json
 {
-  "full_name": "Jaswantsingh",
-  "email": "mjaswant@example.com",
-  "password": "j@$W@nt_!",
+  "full_name": "Rudraksha",
+  "email": "mrudra@example.com",
+  "password": "rudra@ksha_!",
   "phone_number": "+911234567890"
 }
 ```
